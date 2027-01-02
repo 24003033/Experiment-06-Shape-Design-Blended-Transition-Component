@@ -15,7 +15,8 @@ To create a smooth blended transition component using profile curves and surface
 5. Inspect the surface shape and boundary continuity, then save the model.
 
 ## Output Screenshot
-![Experiment 06 – Blended transition component](Screenshots/Experiment-06.webp)
+<img width="1600" height="846" alt="image" src="https://github.com/user-attachments/assets/e196f714-5a61-439f-a74c-efeeffc10ca9" />
+
 
 ## Result
 The blended transition component was modelled and inspected in the CATIA shape-design environment.
